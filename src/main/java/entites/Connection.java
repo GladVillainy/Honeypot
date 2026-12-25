@@ -1,5 +1,8 @@
 package entites;
 
+
+import java.time.LocalDateTime;
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -8,14 +11,15 @@ import lombok.*;
 
 @Entity @AllArgsConstructor
 @NoArgsConstructor @Builder
-@Getter @Setter
+@Getter @Setter @ToString
 public class Connection {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Getter(AccessLevel.NONE)
     @Setter(AccessLevel.NONE)
     Long id;
 
-    int ip;
+    LocalDateTime timeStamp;
+    String ip;
     String loginName;
     String password;
 
