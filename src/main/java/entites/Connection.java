@@ -12,7 +12,7 @@ import lombok.*;
 @Entity @AllArgsConstructor
 @NoArgsConstructor @Builder
 @Getter @Setter @ToString
-public class Connection {
+public class Connection implements IEntity {
     @Id @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Getter(AccessLevel.NONE)
     @Setter(AccessLevel.NONE)
@@ -24,4 +24,8 @@ public class Connection {
     String password;
 
 
+    @Override
+    public Connection getID() {
+        return null;
+    }
 }
