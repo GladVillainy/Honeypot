@@ -1,7 +1,7 @@
 import dao.GenericDAO;
 import entites.Connection;
-import exceptions.HoneyPotException;
-import exceptions.PortException;
+import exception.HoneyPotException;
+import exception.PortException;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
@@ -18,6 +18,15 @@ public class Honeypot {
         this.genericDAO = genericDAO;
     }
 
+    /**
+     * Starts the honeypot and listens for connections on the given port until the program is stopped
+     * Also saves the {@link Connection} in the database using {@link Honeypot#handleConnection(Socket)}
+     * @param port TCP port the application listings to
+     * @param backlog maximum number of incoming connections that can wait inline before their are accepted
+     * @param address the local address the honeypot the binds to
+     * @throws PortException if port could not be opened
+     * @throws HoneyPotException if the clients session was interrupted
+     */
     public void start(int port, int backlog, InetAddress address){
         int timeoutTime = 30_000;
 
@@ -41,6 +50,11 @@ public class Honeypot {
         }
     }
 
+    /**
+     * Handles a single client connection, asks for a username and password and returns a {@link Connection} entity
+     * @param socket the socket connected to the client
+     * @return the socket as an {@link Connection} entity
+     */
     private Connection handleConnection(Socket socket){
         String loginPrompt = "login: ";
         String passwordPrompt = "Password: ";

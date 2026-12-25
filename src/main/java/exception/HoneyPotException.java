@@ -1,10 +1,12 @@
-package exceptions;
+package exception;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * An exception class made for a more general exception purpose
+ * Custom unchecked exception that extends {@link RuntimeException} and carries the error message and the throwable cause.
+ * The exception is logged at error level when it is created.
+ * Intended use: general purpose
  */
 public class HoneyPotException extends RuntimeException {
     private static final Logger logger = LoggerFactory.getLogger(HoneyPotException.class);

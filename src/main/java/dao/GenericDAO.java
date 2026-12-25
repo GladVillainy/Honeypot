@@ -1,7 +1,7 @@
 package dao;
 
 import entites.IEntity;
-import exceptions.DatabaseException;
+import exception.DatabaseException;
 import jakarta.persistence.*;
 
 import java.util.List;

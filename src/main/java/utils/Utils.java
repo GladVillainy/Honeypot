@@ -1,6 +1,6 @@
 package utils;
 
-import exceptions.ApiException;
+import exception.ApiException;
 
 import java.io.IOException;
 import java.io.InputStream;

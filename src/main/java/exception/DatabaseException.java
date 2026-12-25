@@ -1,12 +1,12 @@
-package exceptions;
+package exception;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * Custom unchecked exception that extends {@link RuntimeException} and carries an HTTP status code and the error message.
+ * Custom unchecked exception that extends {@link RuntimeException} and carries the error message and the throwable cause.
  * The exception is logged at error level when it is created.
- * Intended use is for database related exceptions
+ * Intended use for database or persistence layer exceptions
  */
 public class DatabaseException extends RuntimeException {
     private static final Logger logger = LoggerFactory.getLogger(DatabaseException.class);
