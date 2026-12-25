@@ -25,7 +25,7 @@ public class Connection implements IEntity {
 
 
     @Override
-    public Connection getID() {
-        return null;
+    public Long getID() {
+        return id;
     }
 }
