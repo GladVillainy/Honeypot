@@ -16,7 +16,7 @@ public class ConnectionDAO extends GenericDAO<Connection, Integer> {
     public ConnectionDAO(EntityManagerFactory emf) {
         super(emf, Connection.class);
     }
-    
+
     /**
      * Counts how many times each value of the chosen field has been used.
      *
