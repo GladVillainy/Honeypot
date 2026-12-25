@@ -4,7 +4,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /**
- * A more general exception class, made to make it easier for a dev to see where exceptions happends
+ * An exception class made for a more general exception purpose
  */
 public class HoneyPotException extends RuntimeException {
     private static final Logger logger = LoggerFactory.getLogger(HoneyPotException.class);
