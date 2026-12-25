@@ -12,7 +12,6 @@ public class Honeypot {
             while (true){
                 Socket socket = serverSocket.accept();
                 socket.getInetAddress();
-                System.out.println(socket);
                 socket.close();
             }
         } catch (IOException e) {
