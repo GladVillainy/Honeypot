@@ -56,13 +56,13 @@ The OOP concepts I use are inheritance, interfaces and generics:
 
 **Database instead of a log file**
 
-I save the login attempts in a database, because a database is meant to keep data. It is also easier to sort and count the attempts, and I need that for the statistics.
+The data is stored in a database rather than in log files because of the durability and versatility a database provides. A database makes it easier to sort and count the attempts, which is necessary for generating the statistics.
 
-It also makes the project easier to expand. I could add more tables later, for example to show which country an IP address belongs to.
+This choice also makes the project easier to extend. Additional tables could be added later, for example to show the country with which an IP address is associated.
 
 **Only reachable from my own computer**
 
-This is a learning project and an experiment, not a real honeypot for a company. I did not think it would be responsible to open a port to the internet, so it only accepts connections from the computer it runs on.
+This is a learning project and an experiment, not a real honeypot for a system, nor a server. I did not think it would be responsible to open a port to the internet, so it only accepts connections from the computer it runs on.
 
 ---
 
